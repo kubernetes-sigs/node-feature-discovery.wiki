@@ -1,3 +1,5 @@
 `node-feature-discovery` is gathering evidence in order to graduate from the Kubernetes incubator. If you are a user of the project, please add yourself to this list with as much detail as you are comfortable providing (name and email optional).
 
 - First Last <first.last@some.org>
+
+- Jeff Schroeder <jeffschroeder (at) computer.org> - Just experimenting with node-feature-discovery to annotate kubelets with hardware metadata related to CPU information for latency or throughput sensitive HPC workloads.
