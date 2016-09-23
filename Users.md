@@ -2,4 +2,4 @@
 
 - First Last <first.last@some.org>
 
-- Jeff Schroeder <jeffschroeder (at) computer.org> - Just experimenting with node-feature-discovery to annotate kubelets with hardware metadata related to CPU information for latency or throughput sensitive HPC workloads.
+- Jeff Schroeder `<jeffschroeder (at) computer.org>` - Just experimenting with node-feature-discovery to annotate kubelets with hardware metadata related to CPU information for latency or throughput sensitive HPC workloads.
