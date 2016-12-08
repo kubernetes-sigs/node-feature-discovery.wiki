@@ -1,0 +1,3 @@
+`node-feature-discovery` is gathering evidence in order to graduate from the Kubernetes incubator.  The following is an index of related blog posts that users would benefit from reading.  If you have a relevant post and would like to support the project, please add your links here.
+
+* [Node Feature Discovery or: How I Stopped Worrying About Heterogeneity and Love Kubernetes](https://medium.com/intel-sdi/node-feature-discovery-or-how-i-stopped-worrying-about-heterogeneity-and-love-kubernetes-726cc428fe7b#.75o1f320i)
